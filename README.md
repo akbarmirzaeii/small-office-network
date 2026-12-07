@@ -1,4 +1,4 @@
-# Small Office Network (Cisco Packet Tracer)
+[# Small Office Network (Cisco Packet Tracer)
 
 A small office network with two VLANs, inter-VLAN routing,
 DNS and a web server.
@@ -60,3 +60,4 @@ DNS server for all clients: 192.168.20.10
 - `configs/`: router and switch configuration
 
 Note: passwords in the config files are for lab use only.
+](https://github.com/akbarmirzaeii/small-office-network)
